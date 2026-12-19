@@ -46,6 +46,7 @@ public class BanglaTransliterator {
 
     static {
         v("a", "আ", "া");
+        v("aa", "অ্যা", "া");
         v("i", "ই", "ি");
         v("I", "ঈ", "ী");
         v("ee", "ঈ", "ী");
@@ -54,7 +55,6 @@ public class BanglaTransliterator {
         v("e", "এ", "ে");
         v("oi", "ঐ", "ৈ");
         v("ou", "ঔ", "ৌ");
-        v("rri", "ঋ", "ৃ");
         v("Ri", "ঋ", "ৃ");
     }
 

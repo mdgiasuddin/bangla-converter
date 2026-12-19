@@ -17,7 +17,7 @@ and the second is the alternate suggestion.
 | ই, ঈ    | `i`, `ee`   |                 | 
 | উ       | `u`         |                 | 
 | ঊ       | `oo`        |                 | 
-| ঋ       | `rri`, `Ri` |                 |                 
+| ঋ       | `Ri`        |                 |                 
 | এ       | `e`         |                 |                 
 | ঐ       | `oi`        |                 |                 
 | ও       | `o`         |                 |                 
@@ -33,7 +33,7 @@ and the second is the alternate suggestion.
 | ী                      | `I`, `ee`   | ি               |                               |
 | ু                       | `u`         | ূ                |                               |
 | ূ                       | `oo`        | ু ৌ ও             |                               |
-| ৃ                       | `rri`, `Ri` |                 |                               |
+| ৃ                       | `Ri`        |                 |                               |
 | ে                      | `e`         |                 |                               |
 | ৈ                      | `oi`        | ই, োই            |                               |
 | ো                      | `O`         | `o` (alternate) |                               |
